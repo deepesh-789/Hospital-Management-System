@@ -1,0 +1,45 @@
+# Hospital Management System
+
+A Java Swing-based desktop application for managing hospital operations—staff, doctors, and patient records. Includes a secure login interface, intuitive GUI, and JDBC database connectivity for streamlined administration.
+
+## Features
+- **Secure Login**: User authentication to access system features.
+- **Dashboard Views**: Home screen with navigation to staff/doctor management and record operations.
+- **CRUD Operations**: Easily add, update, and delete employees, doctors, and their data.
+- **Database Connectivity**: Integrated with JDBC to handle real-time data storage and retrieval.
+- **Swing GUI**: Clean and interactive interface for desktop use.
+
+## Project Structure
+src/
+├── ui/ – Swing UI classes (e.g., Login, Home, Add/Delete forms)
+├── connection/ – Database connection (e.g., Connect.java)
+├── operations/ – Business logic handlers (e.g., EmpOpera, EmpOperaImp)
+└── classes/ – Entity classes (e.g., Emp, Manager)
+HomepageImage/ – Image resources for UI dashboards
+
+## Prerequisites
+- Java Development Kit (JDK 8 or higher)
+- Relational Database (e.g., MySQL) and its JDBC driver
+- Eclipse or similar IDE (optional but recommended)
+
+## Setup & Running the Application
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/deepesh-789/Hospital-Management-System
+   cd Hospital-Management-System
+2. Import the project into your IDE or compile via command line:
+javac -d bin src/**/*.java
+3. Configure database connection:
+.Update host, username, password, and database name in connection/Connect.java
+4. Run the application:
+java -cp "bin:path/to/mysql-connector.jar" ui.Login
+
+Usage Workflow
+1. Launch the app; Login screen appears.
+
+2. Enter valid credentials to enter the Home/Dashboard.
+
+3. Navigate to manage entities such as staff or doctors — perform create, update, or delete operations as needed.
+
+License
+Specify your license here (e.g., MIT, Apache 2.0).
